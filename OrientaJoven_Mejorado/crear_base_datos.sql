@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS orientajoven CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE orientajoven;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(120) NOT NULL,
+    correo VARCHAR(190) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
